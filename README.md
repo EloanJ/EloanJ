@@ -46,5 +46,5 @@
 ---
 
 <div align="center">
-  <a href="https://instagram.com/elo.jsnr">📷 @elo.jsnr</a>
+  <a href="https://www.instagram.com/elo.jnsr/">📷 @elo.jsnr</a>
 </div>
